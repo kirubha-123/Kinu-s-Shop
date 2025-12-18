@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>KINU's SHOP - Checkout</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- COMMON HEADER -->
+  <header class="amz-header">
+    <div class="amz-header-inner">
+      <div class="amz-logo" onclick="window.location.href='products.html'">
+        KINU's <span>SHOP</span>
+      </div>
+
+      <div class="amz-search">
+        <input type="text" id="searchInput" placeholder="Search products...">
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="amz-user">
+        <span class="hello">Hello, <span id="userName">Guest</span></span>
+        <a href="cart.html" class="amz-cart-link">
+          Cart (<span id="cartCount">0</span>)
+        </a>
+      </div>
+    </div>
+  </header>
+  <!-- END HEADER -->
+
+  <!-- CHECKOUT CONTENT -->
+  <div class="page checkout-page">
+    <a href="cart.html">← Back to Cart</a>
+    <h1 class="page-title">Checkout</h1>
+
+    <div class="checkout-grid">
+      <!-- Left: Address form -->
+      <div class="checkout-card">
+        <h2>Shipping Details</h2>
+        <form id="addressForm" class="address-form">
+          <input type="text" placeholder="Full Name" required>
+          <input type="text" placeholder="Phone Number" required>
+          <input type="text" placeholder="Address Line 1" required>
+          <input type="text" placeholder="Address Line 2">
+          <input type="text" placeholder="City" required>
+          <input type="text" placeholder="State" required>
+          <input type="text" placeholder="ZIP Code" required>
+          <input type="text" placeholder="Country" required>
+
+          <button type="submit" class="btn">Place Order</button>
+        </form>
+      </div>
+
+      <!-- Right: Order summary -->
+      <div class="checkout-card summary-card">
+        <h2>Order Summary</h2>
+        <div id="billDetails" class="bill-details">
+          <p>Fill your details and click <strong>Place Order</strong> to see the bill.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

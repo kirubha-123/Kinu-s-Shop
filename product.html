@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>KINU's SHOP- Product Detail</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- COMMON HEADER -->
+  <header class="amz-header">
+    <div class="amz-header-inner">
+      <div class="amz-logo" onclick="window.location.href='products.html'">
+        KINU's <span> SHOP</span>
+      </div>
+
+      <div class="amz-search">
+        <input type="text" id="searchInput" placeholder="Search products...">
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="amz-user">
+        <span class="hello">Hello, <span id="userName">Guest</span></span>
+        <a href="cart.html" class="amz-cart-link">
+          Cart (<span id="cartCount">0</span>)
+        </a>
+      </div>
+    </div>
+  </header>
+  <!-- END HEADER -->
+
+  <div class="container">
+    <a href="products.html">← Back to Products</a>
+
+    <div id="product-detail" class="product-detail">
+      <!-- JS will inject product info -->
+    </div>
+
+    <button onclick="addToCartFromDetail()" class="detail-add-btn">
+      Add to Cart
+    </button>
+  </div>
+</body>
+</html>
